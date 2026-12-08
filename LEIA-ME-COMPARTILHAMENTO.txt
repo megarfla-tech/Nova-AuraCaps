@@ -1,0 +1,12 @@
+CENTRAL DE LINKS DE COMPARTILHAMENTO AURACAPS
+
+Após publicar esta pasta no Netlify, os links serão:
+https://auracaps.netlify.app/status/
+https://auracaps.netlify.app/mensagem/
+https://auracaps.netlify.app/instagram/
+
+Cada página possui metadados Open Graph próprios e uma imagem correspondente. Ao abrir o link, a pessoa verá a arte e um botão para acessar a loja.
+
+IMPORTANTE: envie/substitua o conteúdo da pasta auracaps_work no repositório GitHub conectado ao Netlify, preservando js/config.js e as configurações atuais. O pacote foi montado a partir do ZIP do projeto disponibilizado nesta conversa; confira antes de publicar se esse é o mesmo estado atual do seu repositório.
+
+No Instagram, o link pode mostrar prévia em mensagens/DM; para publicar no feed ou Stories, é necessário enviar a imagem como mídia.

@@ -1,0 +1,29 @@
+AURACAPS — AJUSTES SOLICITADOS
+
+1) Categoria "Chás em ervas"
+- Slug utilizado: chas-em-ervas.
+- A Home filtra produtos exclusivamente pelo vínculo em product.categories[].slug.
+- Não há fallback por palavras no nome, tipo ou descrição.
+- Produtos só aparecem depois de serem associados à categoria no Supabase.
+- A categoria já existe no projeto Supabase: Chás em ervas / chas-em-ervas.
+- Não foram associados produtos automaticamente.
+
+2) Compartilhamento de produto no WhatsApp
+- O botão compartilha o link /p/{slug}.
+- A Edge Function Netlify em netlify/edge-functions/product-share.ts consulta api_product_catalog.
+- og:image/twitter:image recebem a imagem principal pública do produto no Supabase Storage (bucket products).
+- O Netlify precisa publicar a Edge Function conforme netlify.toml.
+
+3) Imagens de compartilhamento do Supabase
+- Instagram: bucket imagens / instagram.jpg
+- Mensagem: bucket imagens / mensagem.jpg
+- Story (página /status/): bucket imagens / story.jpg
+- As páginas usam essas URLs públicas tanto em og:image/twitter:image quanto na imagem exibida no corpo.
+
+Bucket e arquivos conferidos no Supabase:
+https://knupkactmifimxbemvyh.supabase.co/storage/v1/object/public/imagens/instagram.jpg
+https://knupkactmifimxbemvyh.supabase.co/storage/v1/object/public/imagens/mensagem.jpg
+https://knupkactmifimxbemvyh.supabase.co/storage/v1/object/public/imagens/story.jpg
+
+Após substituir os arquivos no repositório conectado ao Netlify, publicar o site.
+O cache de prévias do WhatsApp pode exigir aguardar ou compartilhar uma URL com query string nova.
